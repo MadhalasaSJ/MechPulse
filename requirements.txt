@@ -1,0 +1,8 @@
+paho-mqtt
+fastapi
+uvicorn
+gradio
+plotly
+pandas
+pytest
+requests
