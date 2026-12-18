@@ -251,7 +251,3 @@ This project follows a zero-cost, simulation-first implementation approach.
 It uses synthetic sensor readings and local infrastructure without requiring physical IoT hardware, paid cloud services or external hosting.
 
 The current implementation uses rule-based threshold monitoring and timestamp-based device health classification.
-
-## License
-
-This project is licensed under the MIT License.
