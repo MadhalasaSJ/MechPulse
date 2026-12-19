@@ -109,7 +109,7 @@ edge-gateway-observability/
 
 ```bash
 git clone https://github.com/MadhalasaSJ/MechPulse.git
-cd edge-gateway-observability
+cd MechPulse
 ```
 
 ### 2. Create a Virtual Environment
