@@ -60,7 +60,7 @@ flowchart TD
 ## Project Structure
 
 ```text
-edge-gateway-observability/
+mechapulse/
 │
 ├── api/
 │   └── main.py
@@ -71,8 +71,15 @@ edge-gateway-observability/
 │   ├── vibration_monitoring.png
 │   ├── alerts.png
 │   ├── device_stale.png
+|   ├── gateway_event_logs.png
 │   └── device_offline.png
 │
+├── exports/
+│   ├── sample_readings.csv
+│   ├── sample_alerts.json
+│   └── sample_gateway_events.json
+├── export_data.py
+|
 ├── dashboard/
 │   └── app.py
 │
@@ -239,6 +246,18 @@ During the recorded test session, the database contained:
 | Gateway Events | 6 |
 
 These are observed test-session counts and not fixed limits.
+
+## Data Exports
+
+The project supports exporting persisted SQLite records for further analysis.
+
+| Export File | Description |
+|---|---|
+| sample_readings.csv | Historical temperature and vibration readings |
+| sample_alerts.json | Recorded sensor threshold alerts |
+| sample_gateway_events.json | Gateway connection and validation events |
+
+Run `python export_data.py` to regenerate the exports.
 
 ## Project Documentation
 
