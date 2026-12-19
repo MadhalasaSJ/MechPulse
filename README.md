@@ -60,44 +60,37 @@ flowchart TD
 ## Project Structure
 
 ```text
-mechapulse/
-│
+MechPulse/
 ├── api/
 │   └── main.py
-│
 ├── assets/
 │   ├── dashboard_overview.png
 │   ├── temperature_monitoring.png
 │   ├── vibration_monitoring.png
 │   ├── alerts.png
 │   ├── device_stale.png
-|   ├── gateway_event_logs.png
+│   ├── gateway_event_logs.png
 │   └── device_offline.png
-│
 ├── exports/
 │   ├── sample_readings.csv
 │   ├── sample_alerts.json
 │   └── sample_gateway_events.json
-├── export_data.py
-|
 ├── dashboard/
 │   └── app.py
-│
 ├── database/
 │   ├── db.py
 │   ├── check_db.py
 │   └── iot_monitoring.db
-│
 ├── docs/
 │   ├── architecture.md
 │   ├── mqtt_specification.md
 │   ├── api_specification.md
 │   ├── data_dictionary.md
 │   └── fault_injection_report.md
-│
 ├── simulator.py
 ├── mqtt_subscriber.py
 ├── edge_gateway.py
+├── export_data.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
@@ -233,6 +226,8 @@ The implementation was verified using simulated device failures and invalid MQTT
 | Missing required fields | Reject incomplete payload | Passed |
 | Device recovery | Restore online status | Passed |
 | SQLite persistence | Retain readings and events | Passed |
+| MQTT broker disconnection | Gateway reconnects after broker restart | Pending |
+| Invalid JSON | Payload rejected and logged | Passed |
 
 ### Database Verification
 
@@ -249,7 +244,8 @@ These are observed test-session counts and not fixed limits.
 
 ## Data Exports
 
-The project supports exporting persisted SQLite records for further analysis.
+The project supports exporting persisted SQLite records for further analysis. 
+Exported record counts may differ from the database verification snapshot because exports are generated from the current database state.
 
 | Export File | Description |
 |---|---|
