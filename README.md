@@ -208,6 +208,12 @@ python dashboard/app.py
 
 ![Offline Device](assets/device_offline.png)
 
+## 7. Gateway Event Logs
+
+The gateway records connection events, shutdown events and invalid MQTT messages in SQLite. The following screenshot shows the recorded gateway events during testing.
+
+![Gateway Event Logs](assets/gateway_event_logs.png)
+
 ## Fault Injection and Testing
 
 The implementation was verified using simulated device failures and invalid MQTT messages.
