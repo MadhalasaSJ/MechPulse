@@ -108,7 +108,7 @@ edge-gateway-observability/
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/MadhalasaSJ/MechPulse
 cd edge-gateway-observability
 ```
 
