@@ -1,0 +1,44 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2026-12-18T13:01:51.260122+00:00",
+        "event_type": "CONNECTION",
+        "description": "Edge gateway connected to MQTT broker"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-12-18T13:08:12.951914+00:00",
+        "event_type": "SHUTDOWN",
+        "description": "Edge gateway stopped"
+    },
+    {
+        "id": 3,
+        "timestamp": "2026-12-18T13:22:12.077061+00:00",
+        "event_type": "CONNECTION",
+        "description": "Edge gateway connected to MQTT broker"
+    },
+    {
+        "id": 4,
+        "timestamp": "2026-12-18T13:43:29.794921+00:00",
+        "event_type": "INVALID_MESSAGE",
+        "description": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+        "id": 5,
+        "timestamp": "2026-12-18T13:44:42.571954+00:00",
+        "event_type": "INVALID_MESSAGE",
+        "description": "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+    },
+    {
+        "id": 6,
+        "timestamp": "2026-12-18T13:45:49.853490+00:00",
+        "event_type": "INVALID_MESSAGE",
+        "description": "Missing field: timestamp"
+    },
+    {
+        "id": 7,
+        "timestamp": "2026-12-18T14:20:48.500872+00:00",
+        "event_type": "SHUTDOWN",
+        "description": "Edge gateway stopped"
+    }
+]

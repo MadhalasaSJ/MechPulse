@@ -1,0 +1,658 @@
+[
+    {
+        "id": 1,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:02:31.595291+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 39.93,
+        "vibration": 4.97
+    },
+    {
+        "id": 2,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:04:06.646783+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.78,
+        "vibration": 4.71
+    },
+    {
+        "id": 3,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:04:06.646783+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 84.78,
+        "vibration": 4.71
+    },
+    {
+        "id": 4,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:04:21.657081+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 45.93,
+        "vibration": 4.93
+    },
+    {
+        "id": 5,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:04:46.673127+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 83.82,
+        "vibration": 4.55
+    },
+    {
+        "id": 6,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:04:46.673127+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 83.82,
+        "vibration": 4.55
+    },
+    {
+        "id": 7,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:05:01.685238+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 79.42,
+        "vibration": 4.75
+    },
+    {
+        "id": 8,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:05:21.699689+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 33.66,
+        "vibration": 4.69
+    },
+    {
+        "id": 9,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:05:36.709141+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 81.99,
+        "vibration": 1.15
+    },
+    {
+        "id": 10,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:06:11.731076+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 71.81,
+        "vibration": 4.75
+    },
+    {
+        "id": 11,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:07:51.817117+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.75,
+        "vibration": 0.33
+    },
+    {
+        "id": 12,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:22:32.373791+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.97,
+        "vibration": 0.92
+    },
+    {
+        "id": 13,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:23:07.387301+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 37.52,
+        "vibration": 4.57
+    },
+    {
+        "id": 14,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:23:22.391789+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 55.04,
+        "vibration": 4.8
+    },
+    {
+        "id": 15,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:23:42.399488+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 68.85,
+        "vibration": 4.89
+    },
+    {
+        "id": 16,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:23:47.401186+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 47.01,
+        "vibration": 4.61
+    },
+    {
+        "id": 17,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:24:12.411844+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 30.7,
+        "vibration": 4.91
+    },
+    {
+        "id": 18,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:24:22.415918+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 69.7,
+        "vibration": 4.66
+    },
+    {
+        "id": 19,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:24:37.427803+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 59.79,
+        "vibration": 4.73
+    },
+    {
+        "id": 20,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:26:57.506605+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 74.88,
+        "vibration": 4.64
+    },
+    {
+        "id": 21,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:27:02.508257+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 83.27,
+        "vibration": 0.24
+    },
+    {
+        "id": 22,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:27:17.512487+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.27,
+        "vibration": 3.57
+    },
+    {
+        "id": 23,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:28:07.533958+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.9,
+        "vibration": 4.1
+    },
+    {
+        "id": 24,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:29:07.571137+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.83,
+        "vibration": 2.27
+    },
+    {
+        "id": 25,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:29:32.582275+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 58.93,
+        "vibration": 4.63
+    },
+    {
+        "id": 26,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:29:52.591138+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 46.44,
+        "vibration": 4.81
+    },
+    {
+        "id": 27,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:30:12.599364+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 83.99,
+        "vibration": 0.31
+    },
+    {
+        "id": 28,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:30:32.609011+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 63.31,
+        "vibration": 4.94
+    },
+    {
+        "id": 29,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:31:12.638368+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.87,
+        "vibration": 0.76
+    },
+    {
+        "id": 30,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:31:17.640845+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 82.39,
+        "vibration": 4.77
+    },
+    {
+        "id": 31,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:31:17.640845+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 82.39,
+        "vibration": 4.77
+    },
+    {
+        "id": 32,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:31:27.644853+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 64.46,
+        "vibration": 4.89
+    },
+    {
+        "id": 33,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:32:37.674703+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 45.25,
+        "vibration": 5.0
+    },
+    {
+        "id": 34,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:34:17.717851+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.09,
+        "vibration": 2.39
+    },
+    {
+        "id": 35,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:34:42.727482+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.35,
+        "vibration": 4.08
+    },
+    {
+        "id": 36,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:35:02.737505+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.13,
+        "vibration": 0.21
+    },
+    {
+        "id": 37,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:35:27.756814+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 33.4,
+        "vibration": 4.66
+    },
+    {
+        "id": 38,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:36:12.774154+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 45.51,
+        "vibration": 4.51
+    },
+    {
+        "id": 39,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:37:37.811754+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 54.81,
+        "vibration": 4.61
+    },
+    {
+        "id": 40,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:38:02.825811+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 42.58,
+        "vibration": 4.67
+    },
+    {
+        "id": 41,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:38:27.837276+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.97,
+        "vibration": 1.16
+    },
+    {
+        "id": 42,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:39:17.858857+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.37,
+        "vibration": 3.01
+    },
+    {
+        "id": 43,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:39:52.875071+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 81.87,
+        "vibration": 0.21
+    },
+    {
+        "id": 44,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:40:02.882087+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 34.57,
+        "vibration": 4.74
+    },
+    {
+        "id": 45,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:40:07.885232+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 56.26,
+        "vibration": 4.72
+    },
+    {
+        "id": 46,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:41:02.906778+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 82.91,
+        "vibration": 0.5
+    },
+    {
+        "id": 47,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:41:07.908854+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.46,
+        "vibration": 0.85
+    },
+    {
+        "id": 48,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:47:16.970152+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 26.69,
+        "vibration": 4.69
+    },
+    {
+        "id": 49,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:47:41.975181+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.93,
+        "vibration": 3.43
+    },
+    {
+        "id": 50,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:47:56.977807+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 81.9,
+        "vibration": 2.27
+    },
+    {
+        "id": 51,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:48:51.989816+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 58.07,
+        "vibration": 4.8
+    },
+    {
+        "id": 52,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:49:11.993591+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 81.31,
+        "vibration": 1.52
+    },
+    {
+        "id": 53,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:50:12.005503+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 30.26,
+        "vibration": 4.86
+    },
+    {
+        "id": 54,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:50:47.014353+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.89,
+        "vibration": 4.86
+    },
+    {
+        "id": 55,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:50:47.014353+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 84.89,
+        "vibration": 4.86
+    },
+    {
+        "id": 56,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:53:07.044873+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 59.92,
+        "vibration": 4.98
+    },
+    {
+        "id": 57,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:54:22.056803+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.53,
+        "vibration": 0.23
+    },
+    {
+        "id": 58,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:54:27.057324+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 27.2,
+        "vibration": 4.81
+    },
+    {
+        "id": 59,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:54:47.061045+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 52.35,
+        "vibration": 4.51
+    },
+    {
+        "id": 60,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:55:27.068398+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.54,
+        "vibration": 2.53
+    },
+    {
+        "id": 61,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:55:52.073231+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 81.74,
+        "vibration": 2.69
+    },
+    {
+        "id": 62,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:56:57.085384+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 39.39,
+        "vibration": 4.88
+    },
+    {
+        "id": 63,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:58:07.098528+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 78.61,
+        "vibration": 4.92
+    },
+    {
+        "id": 64,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:59:02.108044+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 52.29,
+        "vibration": 4.79
+    },
+    {
+        "id": 65,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T13:59:52.116275+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.8,
+        "vibration": 1.67
+    },
+    {
+        "id": 66,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:00:47.127359+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 83.28,
+        "vibration": 4.42
+    },
+    {
+        "id": 67,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:01:07.131047+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.9,
+        "vibration": 1.21
+    },
+    {
+        "id": 68,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:01:17.132674+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 38.02,
+        "vibration": 4.68
+    },
+    {
+        "id": 69,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:02:37.145284+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 28.04,
+        "vibration": 4.74
+    },
+    {
+        "id": 70,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:04:02.160280+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 26.05,
+        "vibration": 4.67
+    },
+    {
+        "id": 71,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:04:42.167463+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.03,
+        "vibration": 4.61
+    },
+    {
+        "id": 72,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:04:42.167463+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 84.03,
+        "vibration": 4.61
+    },
+    {
+        "id": 73,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:04:57.170286+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.11,
+        "vibration": 0.52
+    },
+    {
+        "id": 74,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:05:12.172536+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.47,
+        "vibration": 0.8
+    },
+    {
+        "id": 75,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:05:27.175208+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.97,
+        "vibration": 1.64
+    },
+    {
+        "id": 76,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:05:32.175741+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 80.24,
+        "vibration": 3.68
+    },
+    {
+        "id": 77,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:06:12.181505+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.59,
+        "vibration": 1.8
+    },
+    {
+        "id": 78,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:07:22.192649+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 57.16,
+        "vibration": 4.62
+    },
+    {
+        "id": 79,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:07:27.193395+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 81.92,
+        "vibration": 0.84
+    },
+    {
+        "id": 80,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:07:32.194601+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.91,
+        "vibration": 0.41
+    },
+    {
+        "id": 81,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:07:37.195249+00:00",
+        "alert_type": "HIGH TEMPERATURE",
+        "temperature": 84.95,
+        "vibration": 4.67
+    },
+    {
+        "id": 82,
+        "device_id": "device_001",
+        "timestamp": "2026-12-18T14:07:37.195249+00:00",
+        "alert_type": "HIGH VIBRATION",
+        "temperature": 84.95,
+        "vibration": 4.67
+    }
+]
